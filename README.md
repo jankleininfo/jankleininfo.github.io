@@ -1,9 +1,7 @@
 # Jan Klein
 ## Website: [ict.pages.dev](https://ict.pages.dev/)
 ## Google Developers: [g.dev/JanKlein](https://g.dev/janklein)
-## GitHub Page: [jankleininfo.github.io](https://jankleininfo.github.io)
-## GitHub Developers: [github.com/jankleininfo](https://github.com/jankleininfo)
-## X: [x.com/JanKleinInfo](https://x.com/JanKleinInfo)
+## GitHub Developers: [github.com/JanKleinInfo](https://github.com/jankleininfo)
 
 ## p7os
 ### p7os | p7 Open Source
