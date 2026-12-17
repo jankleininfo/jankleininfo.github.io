@@ -4,8 +4,7 @@
 ## GitHub Developers: [github.com/JanKleinInfo](https://github.com/jankleininfo)
 
 # p7os
-## p7os | p7 Open Source
-### [p7os.github.io](https://p7os.github.io/)
+## p7os | p7 Open Source: [p7os.github.io](https://p7os.github.io/)
 ### A Professional Digital Planner, Secure, Private, Saves All Your Notes, Media, and Events Directly on Your Device.
 ### No Cloud, No Accounts, Just Your Data in Your Hands.
 ### Ultra Lightweight App (ULP), under 0.85 MB total.
